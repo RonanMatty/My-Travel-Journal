@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ivShoppingCentre"
+        android:layout_width="348dp"
+        android:layout_height="274dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="@string/desc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="81dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="4dp"
+        android:hint="@string/Hint"
+        style="@style/DetailsTextViewsNames"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivShoppingCentre" />
+
+    <TextView
+        android:id="@+id/tvSuburb"
+        android:layout_width="75dp"
+        android:layout_height="20dp"
+        android:layout_marginTop="32dp"
+        style="@style/DetailsTextViewsSuburbsDateVisited"
+        android:hint="@string/Hint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvName" />
+
+    <CheckBox
+        android:id="@+id/cbxGoAgain"
+        style="@style/DetailsRadioCheckBoxSpinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="72dp"
+        android:layout_marginTop="24dp"
+        android:text="@string/Checkbox"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rtbRating" />
+
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="horizontal"
+        app:layout_constraintStart_toEndOf="@+id/cbxGoAgain"
+        app:layout_constraintTop_toBottomOf="@+id/rtbRating">
+
+        <RadioButton
+            android:id="@+id/rdbFun"
+            android:layout_width="66dp"
+            android:layout_height="wrap_content"
+            style="@style/DetailsRadioCheckBoxSpinner"
+            android:text="@string/radio1"
+            tools:layout_editor_absoluteX="166dp"
+            tools:layout_editor_absoluteY="430dp" />
+
+        <RadioButton
+            android:id="@+id/rdbNotFun"
+            style="@style/DetailsRadioCheckBoxSpinner"
+            android:layout_width="98dp"
+            android:layout_height="wrap_content"
+            android:text="@string/radio2"
+            tools:layout_editor_absoluteX="166dp"
+            tools:layout_editor_absoluteY="478dp" />
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvDateVisited"
+        style="@style/DetailsTextViewsSuburbsDateVisited"
+        android:layout_width="77dp"
+        android:layout_height="21dp"
+        android:layout_marginTop="20dp"
+        android:hint="@string/Hint"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvSuburb" />
+
+    <Spinner
+        android:id="@+id/spinChoice"
+        android:layout_width="300dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="44dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        style="@style/DetailsRadioCheckBoxSpinner"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cbxGoAgain"
+        app:layout_constraintVertical_bias="0.153" />
+
+    <RatingBar
+        android:id="@+id/rtbRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvDateVisited" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

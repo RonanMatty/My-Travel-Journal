@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Pass-Task2A-Wish-You-Were-Here</string>
+    <string name="desc">A Shopping Centre</string>
+
+    <string name="ChadstoneName">Chadstone</string>
+    <string name="ChadstoneRating">5</string>
+
+    <string name="WaverlyName">Waverly Gardens</string>
+    <string name="WaverlyRating">3</string>
+
+    <string name="WestfieldName">Fountain Gate</string>
+    <string name="WestfieldRating">4</string>
+
+    <string name="MelbourneName">Melbourne Central</string>
+    <string name="MelbourneRating">5</string>
+
+    <string name="Checkbox">Go again?</string>
+
+    <string name="radio1">Fun</string>
+    <string name="radio2">Not Fun</string>
+
+    <string name="Hint">Aaaaaaaaa</string>
+
+
+    <string-array name="opinion">
+        <item>Amazing!</item>
+        <item>Meh</item>
+        <item>Terrible</item>
+        <item>I\'ll give it another go…</item>
+    </string-array>
+</resources>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/ivChadstone"
+        android:layout_width="204dp"
+        android:layout_height="197dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="124dp"
+        android:contentDescription="@string/desc"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/chadstone" />
+
+    <TextView
+        android:id="@+id/tvChadstoneRating"
+        android:layout_width="57dp"
+        android:layout_height="21dp"
+        android:layout_marginStart="68dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/ChadstoneRating"
+        style="@style/MainTextViewsRatings"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvChadstoneName" />
+
+    <TextView
+        android:id="@+id/tvWaverlyRating"
+        style="@style/MainTextViewsRatings"
+        android:layout_width="48dp"
+        android:layout_height="23dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="68dp"
+        android:text="@string/WaverlyRating"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvWaverlyName" />
+
+    <TextView
+        android:id="@+id/tvChadstoneName"
+        android:layout_width="116dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/ChadstoneName"
+        style="@style/MainTextViewsNames"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivChadstone" />
+
+    <TextView
+        android:id="@+id/tvMelbourneRating"
+        style="@style/MainTextViewsRatings"
+        android:layout_width="57dp"
+        android:layout_height="21dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="56dp"
+        android:text="@string/MelbourneRating"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvMelbourneName" />
+
+    <ImageView
+        android:id="@+id/ivMelbourne"
+        android:layout_width="198dp"
+        android:layout_height="213dp"
+        android:layout_marginEnd="4dp"
+        android:layout_marginBottom="192dp"
+        android:contentDescription="@string/desc"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvWaverlyRating"
+        app:layout_constraintVertical_bias="0.152"
+        app:srcCompat="@drawable/melbourne_central" />
+
+    <TextView
+        android:id="@+id/tvWestfieldRating"
+        android:layout_width="57dp"
+        android:layout_height="21dp"
+        android:layout_marginStart="68dp"
+        style="@style/MainTextViewsRatings"
+        android:layout_marginTop="8dp"
+        android:text="@string/WestfieldRating"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvWestfieldName" />
+
+    <TextView
+        android:id="@+id/tvMelbourneName"
+        style="@style/MainTextViewsNames"
+        android:layout_width="150dp"
+        android:layout_height="24dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/MelbourneName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivMelbourne" />
+
+    <TextView
+        android:id="@+id/tvWestfieldName"
+        android:layout_width="116dp"
+        android:layout_height="24dp"
+        style="@style/MainTextViewsNames"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/WestfieldName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivWestfield" />
+
+    <TextView
+        android:id="@+id/tvWaverlyName"
+        android:layout_width="116dp"
+        android:layout_height="21dp"
+        android:layout_marginTop="12dp"
+        style="@style/MainTextViewsNames"
+        android:layout_marginEnd="36dp"
+        android:text="@string/WaverlyName"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ivWaverlyGardens" />
+
+    <ImageView
+        android:id="@+id/ivWaverlyGardens"
+        android:layout_width="199dp"
+        android:layout_height="197dp"
+        android:layout_marginTop="124dp"
+        android:layout_marginEnd="4dp"
+        android:contentDescription="@string/desc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/waverly_gardens" />
+
+    <ImageView
+        android:id="@+id/ivWestfield"
+        android:layout_width="203dp"
+        android:layout_height="207dp"
+        android:layout_marginStart="4dp"
+        android:layout_marginBottom="196dp"
+        android:contentDescription="@string/desc"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvChadstoneRating"
+        app:layout_constraintVertical_bias="0.1"
+        app:srcCompat="@drawable/westfield_fountain_gate" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
