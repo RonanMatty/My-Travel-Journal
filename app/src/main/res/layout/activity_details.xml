@@ -17,11 +17,11 @@
 
     <TextView
         android:id="@+id/tvName"
-        android:layout_width="81dp"
+        style="@style/DetailsTextViewsNames"
+        android:layout_width="157dp"
         android:layout_height="30dp"
         android:layout_marginTop="4dp"
         android:hint="@string/Hint"
-        style="@style/DetailsTextViewsNames"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
         app:layout_constraintStart_toStartOf="parent"
@@ -29,10 +29,10 @@
 
     <TextView
         android:id="@+id/tvSuburb"
-        android:layout_width="75dp"
+        style="@style/DetailsTextViewsSuburbsDateVisited"
+        android:layout_width="115dp"
         android:layout_height="20dp"
         android:layout_marginTop="32dp"
-        style="@style/DetailsTextViewsSuburbsDateVisited"
         android:hint="@string/Hint"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.498"
@@ -82,7 +82,7 @@
     <TextView
         android:id="@+id/tvDateVisited"
         style="@style/DetailsTextViewsSuburbsDateVisited"
-        android:layout_width="77dp"
+        android:layout_width="113dp"
         android:layout_height="21dp"
         android:layout_marginTop="20dp"
         android:hint="@string/Hint"
