@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Pass-Task2A-Wish-You-Were-Here"
+rootProject.name = "Challenge-Task2B-My-Travel-Journal"
 include ':app'

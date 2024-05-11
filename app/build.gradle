@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.pass_task2a_wish_you_were_here'
+    namespace 'com.example.challenge_task2b_my_travel_journal'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.pass_task2a_wish_you_were_here"
+        applicationId "com.example.challenge_task2b_my_travel_journal"
         minSdk 33
         targetSdk 34
         versionCode 1

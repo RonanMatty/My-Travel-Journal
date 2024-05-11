@@ -1,4 +1,4 @@
-package com.example.pass_task2a_wish_you_were_here
+package com.example.challenge_task2b_my_travel_journal
 
 import org.junit.Test
 
