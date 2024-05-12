@@ -7,6 +7,8 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import kotlin.math.round
+import kotlin.math.roundToInt
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -48,7 +50,13 @@ class MainActivity : AppCompatActivity() {
             if (it.resultCode == Activity.RESULT_OK) {
                 it.data?.getParcelableExtra("newInfo", Information::class.java)?.let {
                     tvChadstoneName.text = it.name
-                    tvChadstoneRating.text = it.rating.toString()
+                    if (it.rating.roundToInt().toFloat() == it.rating) {
+                        tvChadstoneRating.text = it.rating.toInt().toString()
+                    }
+                    else {
+                        tvChadstoneRating.text = it.rating.toString()
+                    }
+
                     suburbValueChadstone = it.suburb
                     dateValueChadstone = it.date
                 }
@@ -59,7 +67,13 @@ class MainActivity : AppCompatActivity() {
             if (it.resultCode == Activity.RESULT_OK) {
                 it.data?.getParcelableExtra("newInfo", Information::class.java)?.let {
                     tvMelbourneName.text = it.name
-                    tvMelbourneRating.text = it.rating.toString()
+                    if (it.rating.roundToInt().toFloat() == it.rating) {
+                        tvMelbourneRating.text = it.rating.toInt().toString()
+                    }
+                    else {
+                        tvMelbourneRating.text = it.rating.toString()
+                    }
+
                     suburbValueMelb = it.suburb
                     dateValueMelb = it.date
                 }
@@ -70,7 +84,12 @@ class MainActivity : AppCompatActivity() {
             if (it.resultCode == Activity.RESULT_OK) {
                 it.data?.getParcelableExtra("newInfo", Information::class.java)?.let {
                     tvWaverlyName.text = it.name
-                    tvWaverlyRating.text = it.rating.toString()
+                    if (it.rating.roundToInt().toFloat() == it.rating) {
+                        tvWaverlyRating.text = it.rating.toInt().toString()
+                    }
+                    else {
+                        tvWaverlyRating.text = it.rating.toString()
+                    }
                     suburbValueWaverly = it.suburb
                     dateValueWaverly = it.date
                 }
@@ -81,7 +100,13 @@ class MainActivity : AppCompatActivity() {
             if (it.resultCode == Activity.RESULT_OK) {
                 it.data?.getParcelableExtra("newInfo", Information::class.java)?.let {
                     tvWestfieldName.text = it.name
-                    tvWestfieldRating.text = it.rating.toString()
+                    if (it.rating.roundToInt().toFloat() == it.rating) {
+                        tvWestfieldRating.text = it.rating.toInt().toString()
+                    }
+                    else {
+                        tvWestfieldRating.text = it.rating.toString()
+                    }
+
                     suburbValueFountainGate = it.suburb
                     dateValueCFountainGate = it.date
                 }
